@@ -26,20 +26,21 @@
   .nums span { font-size: 10px; color: #444; }
 
   /* lead stories */
-  .leads { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 7px; padding: 7px 8px 0; height: 504px; }
-  .lead { background: #fff; border: 1px solid #cfc7b5; display: flex; flex-direction: column; }
-  .lead svg { width: 100%; height: 132px; display: block; flex: none; border-bottom: 3px solid var(--c); }
+  .leads { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: 1fr 1fr; gap: 7px; padding: 7px 8px 0; height: 486px; }
+  .lead { overflow: hidden; background: #fff; border: 1px solid #cfc7b5; display: flex; flex-direction: column; }
+  .lead svg { width: 100%; height: 112px; display: block; flex: none; border-bottom: 3px solid var(--c); }
   .lead .t { padding: 5px 8px 0; }
   .tag { font-size: 9.5px; font-weight: 800; letter-spacing: 1.2px; color: var(--c); }
   .lead h2 { font-family: Georgia, serif; font-size: 17px; line-height: 19px; margin-top: 2px; }
-  .lead p { font-size: 11.2px; line-height: 13.4px; color: #333; margin-top: 3px; }
-  .badge { position: relative; }
+  .lead p { font-size: 11px; line-height: 13px; color: #333; margin-top: 3px; }
+  .src { font-size: 9.5px; letter-spacing: 0.6px; color: #777; margin-top: 3px; font-weight: 700; }
+  .also li em { font-style: normal; color: #888; font-size: 9px; }
 
   /* also list */
-  .also { display: grid; align-content: start; grid-template-columns: 1fr 1fr 1fr; gap: 0 14px; padding: 6px 10px 0; height: 300px; }
+  .also { display: grid; align-content: start; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 0 10px; padding: 6px 8px 0; }
   .also h3 { grid-column: 1 / -1; font-size: 11px; letter-spacing: 2px; font-weight: 900; color: #10213f; border-bottom: 2px solid #10213f; padding-bottom: 2px; margin-bottom: 3px; }
   .also ul { list-style: none; }
-  .also li { font-size: 10.9px; line-height: 13px; padding: 2px 0; border-bottom: 1px dotted #bbb; }
+  .also li { font-size: 10.3px; line-height: 12.2px; padding: 1.6px 0; border-bottom: 1px dotted #bbb; }
   .also li i { font-style: normal; font-weight: 800; font-size: 9px; letter-spacing: 0.6px; color: #fff; background: var(--r); padding: 0 3px; border-radius: 2px; margin-right: 3px; }
 
   /* date check */
@@ -53,7 +54,7 @@
   <div class="k">THE WORLD IN ONE DAY</div>
   <h1>Thursday 3 December 2026</h1>
   <div class="lede">Kyiv counts 25 dead and a damaged German embassy · Hundreds feared lost off Mauritania · November breaks the heat record</div>
-  <div class="meta">32 STORIES · 6 REGIONS</div>
+  <div class="meta">43 STORIES · 6 REGIONS</div>
   <div class="stamp"><small>NEWS OF</small>3 DEC 2026</div>
 </header>
 
@@ -69,7 +70,7 @@
 <main class="leads">
   <!-- 1 Ukraine -->
   <article class="lead" style="--c:#b5121b">
-    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMid slice">
+    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMin slice">
       <rect width="330" height="132" fill="#b9c6d6"/>
       <path d="M0 110 H330 V132 H0z" fill="#8a8f96"/>
       <!-- smoke -->
@@ -92,14 +93,15 @@
     </svg>
     <div class="t">
       <div class="tag">EUROPE · KYIV · WAR</div>
-      <h2>Strikes kill 25 across Ukraine; German embassy and Kyiv opera hit</h2>
+      <h2>25 killed across Ukraine; German embassy in Kyiv hit</h2>
       <p>Officials raise the toll from Russia's daylight drone and missile barrage. Thursday: a new strike on Kyiv kills three; Ukraine fires hundreds of drones at Russia.</p>
+      <div class="src">SOURCES: BBC · FRANCE 24 · NYT</div>
     </div>
   </article>
 
   <!-- 2 Mauritania -->
   <article class="lead" style="--c:#c2620f">
-    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMid slice">
+    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMin slice">
       <rect width="330" height="132" fill="#f3c98b"/>
       <circle cx="270" cy="34" r="20" fill="#f7a440"/>
       <path d="M0 62 Q40 54 80 62 T160 62 T240 62 T330 62 V132 H0z" fill="#2c6e8f"/>
@@ -120,12 +122,13 @@
       <div class="tag">AFRICA · MAURITANIA · MIGRATION</div>
       <h2>Migrant boat capsizes off Mauritania; hundreds feared dead</h2>
       <p>Confusion over the toll as a canoe bound for Spain's Canary Islands sinks on the Atlantic route; families mourn relatives who left in secret.</p>
+      <div class="src">SOURCES: BBC · FRANCE 24</div>
     </div>
   </article>
 
   <!-- 3 Climate -->
   <article class="lead" style="--c:#d1495b">
-    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMid slice">
+    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMin slice">
       <rect width="330" height="132" fill="#fff4ea"/>
       <!-- bars of Novembers -->
       <g>
@@ -150,12 +153,13 @@
       <div class="tag">CLIMATE · GLOBAL</div>
       <h2>November is the hottest on record, years ahead of forecasts</h2>
       <p>Earth's average warmth reached a level many climate models did not expect until the 2030s, with a record-breaking El Niño pushing temperatures higher.</p>
+      <div class="src">SOURCES: NPR · SKY NEWS · BBC</div>
     </div>
   </article>
 
   <!-- 4 Riyadh -->
   <article class="lead" style="--c:#1f7a6d">
-    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMid slice">
+    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMin slice">
       <rect width="330" height="132" fill="#cfe3ec"/>
       <rect y="112" width="330" height="20" fill="#e3cf9c"/>
       <rect x="40" y="60" width="34" height="52" fill="#93a8bd" stroke="#555"/>
@@ -175,12 +179,13 @@
       <div class="tag">MIDDLE EAST · RIYADH · WAR</div>
       <h2>Houthi missile shot down; debris hits a Riyadh office tower</h2>
       <p>The Saudi-led coalition says four people were hurt. Iran threatens region-wide retaliation if its energy sites are struck.</p>
+      <div class="src">SOURCES: AL JAZEERA · FRANCE 24 · CNBC</div>
     </div>
   </article>
 
   <!-- 5 US Supreme Court -->
   <article class="lead" style="--c:#3a4f9a">
-    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMid slice">
+    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMin slice">
       <rect width="330" height="132" fill="#dfe6f2"/>
       <rect x="60" y="104" width="210" height="10" fill="#c9c2b0"/><rect x="52" y="114" width="226" height="10" fill="#bdb6a3"/>
       <path d="M60 50 L165 18 L270 50z" fill="#e9e3d3" stroke="#666"/>
@@ -200,12 +205,13 @@
       <div class="tag">N. AMERICA · WASHINGTON · LAW</div>
       <h2>Supreme Court divided over state bans on AR-15-style rifles</h2>
       <p>Justices weigh bans on guns used in many mass shootings. Congress sends Trump a bill to release more Epstein files.</p>
+      <div class="src">SOURCES: BBC · AL JAZEERA</div>
     </div>
   </article>
 
   <!-- 6 Nvidia / Korea-China -->
   <article class="lead" style="--c:#2d6a4f">
-    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMid slice">
+    <svg viewBox="0 0 330 132" preserveAspectRatio="xMidYMin slice">
       <rect width="330" height="132" fill="#e4efe7"/>
       <!-- Capitol -->
       <rect x="20" y="92" width="150" height="26" fill="#efebe0" stroke="#666"/>
@@ -224,43 +230,57 @@
       <div class="tag">N. AMERICA · TECH</div>
       <h2>Lawmakers say Nvidia's lawyer contradicted Huang on China chips</h2>
       <p>Jensen Huang faces a public hearing after closed-door questions on chips smuggled to China; Congress readies a vote to bar Chinese carmakers.</p>
+      <div class="src">SOURCES: BBC · CNBC · FRANCE 24</div>
     </div>
   </article>
 </main>
 
 <section class="also">
-  <h3>ALSO ON 3 DECEMBER 2026 — 26 MORE STORIES</h3>
+  <h3>ALSO ON 3 DECEMBER 2026 — 37 MORE STORIES · OUTLET IN GREY</h3>
   <ul>
-    <li style="--r:#7b3fa0"><i>ASIA</i>Seoul's top court makes ex-first lady Kim Keon Hee's 5-year term final</li>
-    <li style="--r:#7b3fa0"><i>ASIA</i>Kim Jong Un heads home from China after two days of talks with Xi</li>
-    <li style="--r:#7b3fa0"><i>ASIA</i>Asian stocks rally: Kospi +3.4%, Nikkei +1.8%</li>
-    <li style="--r:#7b3fa0"><i>ASIA</i>Nepal confirms thousands more deaths from August floods</li>
-    <li style="--r:#7b3fa0"><i>ASIA</i>Maria Ressa tells Duterte's ICC trial of "hog-tied" drug-war victims</li>
-    <li style="--r:#7b3fa0"><i>ASIA</i>China cracks down on microdrama tropes as the industry booms</li>
-    <li style="--r:#1f7a6d"><i>MIDEAST</i>Israel: Bennett rejects an Eisenkot government backed by Arab parties</li>
-    <li style="--r:#1f7a6d"><i>MIDEAST</i>Syria's embassy in Ankara reopens after 14 years</li>
-    <li style="--r:#1f7a6d"><i>MIDEAST</i>Hezbollah supporters clash with police in Beirut</li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>Seoul's top court makes ex-first lady Kim Keon Hee's 5-year term final <em>SBS</em></li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>Kim Jong Un heads home from China after two days of talks with Xi <em>SBS</em></li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>Asian stocks rally: Kospi +3.4%, Nikkei +1.8% <em>India TV</em></li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>Nepal confirms thousands more deaths from August floods <em>BBC</em></li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>Maria Ressa tells Duterte's ICC trial of "hog-tied" drug-war victims <em>Al Jazeera</em></li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>China cracks down on microdrama tropes as the industry booms <em>BBC</em></li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>India debates Modi's plan to enlarge parliament and redraw seats <em>NPR · DW</em></li>
+    <li style="--r:#7b3fa0"><i>ASIA</i>Japan's nuclear-submarine plan opens a defence debate <em>DW</em></li>
+    <li style="--r:#1f7a6d"><i>MIDEAST</i>Bennett rejects an Eisenkot government backed by Arab parties <em>Al Jazeera</em></li>
+    <li style="--r:#1f7a6d"><i>MIDEAST</i>Syria's embassy in Ankara reopens after 14 years <em>AA</em></li>
   </ul>
   <ul>
-    <li style="--r:#b5121b"><i>EUROPE</i>Norway's governing party ousts the Nobel Peace Prize committee chair</li>
-    <li style="--r:#b5121b"><i>EUROPE</i>Spanish police ask to investigate caretaker PM Pedro Sánchez</li>
-    <li style="--r:#b5121b"><i>EUROPE</i>NATO: Rubio warns the Ukraine war risks spreading to other countries</li>
-    <li style="--r:#b5121b"><i>EUROPE</i>EU unveils its first fusion-energy strategy, plants by 2034</li>
-    <li style="--r:#b5121b"><i>EUROPE</i>UK petrol falls 16p in November, biggest monthly drop on record</li>
-    <li style="--r:#c2620f"><i>AFRICA</i>UN: famine warnings "flashing red" in Somalia, South Sudan, Sudan</li>
-    <li style="--r:#c2620f"><i>AFRICA</i>UAE quits the Quad group seeking to end Sudan's war</li>
-    <li style="--r:#c2620f"><i>AFRICA</i>Morocco's Hakimi named African Player of the Year again</li>
-    <li style="--r:#c2620f"><i>AFRICA</i>Malawi drivers queue for days as fuel shortages bite</li>
+    <li style="--r:#b5121b"><i>EUROPE</i>Norway's governing party ousts the Nobel Peace Prize committee chair <em>BBC · NYT</em></li>
+    <li style="--r:#b5121b"><i>EUROPE</i>Spanish police ask to investigate caretaker PM Pedro Sánchez <em>NYT</em></li>
+    <li style="--r:#b5121b"><i>EUROPE</i>NATO: Rubio warns the Ukraine war risks spreading to other countries <em>BBC</em></li>
+    <li style="--r:#b5121b"><i>EUROPE</i>EU unveils its first fusion-energy strategy, plants by 2034 <em>AA</em></li>
+    <li style="--r:#b5121b"><i>EUROPE</i>Ukraine fires hundreds of drones at Russia; Moscow hits Black Sea ships <em>France 24</em></li>
+    <li style="--r:#b5121b"><i>EUROPE</i>UK to bar hospitals, schools and power plants from paying ransoms <em>BBC</em></li>
+    <li style="--r:#b5121b"><i>EUROPE</i>UK petrol falls 16p in November, biggest monthly drop on record <em>BBC</em></li>
+    <li style="--r:#b5121b"><i>EUROPE</i>BBC opens an independent review of its Israel-Palestine coverage <em>Al Jazeera</em></li>
+    <li style="--r:#b5121b"><i>SPORT</i>Pochettino makes Man Utd's worst start in 105 years <em>Al Jazeera</em></li>
   </ul>
   <ul>
-    <li style="--r:#3a4f9a"><i>AMERICAS</i>Fort Hood gunman to be executed by firing squad on Saturday</li>
-    <li style="--r:#3a4f9a"><i>AMERICAS</i>Haiti deploys Salvadoran troops to retake gang-held Carrefour</li>
-    <li style="--r:#3a4f9a"><i>AMERICAS</i>Trump posthumously pardons boxing legend Joe Louis</li>
-    <li style="--r:#3a4f9a"><i>AMERICAS</i>Cubans scavenge cargo from the sunken ship Halima</li>
-    <li style="--r:#3a4f9a"><i>AMERICAS</i>Judge throws out US transgender-sports case against Maine</li>
-    <li style="--r:#2d6a4f"><i>TECH</i>Tech giants urge a shift to post-quantum encryption</li>
-    <li style="--r:#2d6a4f"><i>TECH</i>China restricts exports of humanoid robots</li>
-    <li style="--r:#555"><i>ARTS</i>A 1730s silver tureen sells for a record ~$16m at Christie's</li>
+    <li style="--r:#c2620f"><i>AFRICA</i>UN: famine warnings "flashing red" in Somalia, South Sudan, Sudan <em>Al Jazeera</em></li>
+    <li style="--r:#c2620f"><i>AFRICA</i>UAE quits the Quad group seeking to end Sudan's war <em>NYT</em></li>
+    <li style="--r:#c2620f"><i>AFRICA</i>Malawi drivers queue for days as fuel shortages bite <em>BBC</em></li>
+    <li style="--r:#c2620f"><i>SPORT</i>Morocco's Hakimi named African Player of the Year again <em>France 24</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Fort Hood gunman to be executed by firing squad on Saturday <em>Sky · France 24</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Haiti deploys Salvadoran troops to retake gang-held Carrefour <em>France 24</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Trump posthumously pardons boxing legend Joe Louis <em>Al Jazeera</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Cubans scavenge cargo from the sunken ship Halima <em>NPR</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Afghans face US deportation despite fears for their safety <em>BBC</em></li>
+  </ul>
+  <ul>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Judge throws out US transgender-sports case against Maine <em>Al Jazeera</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Trump condemns stripping John Wayne's name from a California airport <em>BBC</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>US proposes first definition of ultraprocessed foods <em>CNBC</em></li>
+    <li style="--r:#3a4f9a"><i>AMERICAS</i>Paraguay's ex-first lady charged with money laundering <em>Al Jazeera</em></li>
+    <li style="--r:#2d6a4f"><i>TECH</i>Tech giants urge a shift to post-quantum encryption <em>Al Jazeera</em></li>
+    <li style="--r:#2d6a4f"><i>TECH</i>Anthropic study: AI users as satisfied with life as the public <em>Al Jazeera</em></li>
+    <li style="--r:#2d6a4f"><i>ECONOMY</i>Global economy to add 89 million net jobs by 2032, report says <em>CNBC</em></li>
+    <li style="--r:#555"><i>ARTS</i>A 1730s silver tureen sells for a record ~$16m at Christie's <em>NYT</em></li>
+    <li style="--r:#1f7a6d"><i>MIDEAST</i>Hezbollah supporters clash with police in Beirut <em>NYT</em></li>
   </ul>
 </section>
 
